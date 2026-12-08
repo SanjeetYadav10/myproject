@@ -255,7 +255,7 @@ public:
 
 // ============================================================================
 // 4. OFFLINE WINDOWS SAPI VOICE ENGINE & VOICE COMMANDS
-// ============================================================================
+// ========================================================
 class NativeVoiceEngine {
 public:
     NativeVoiceEngine() : m_running(false), m_muted(false) {}
